@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Doctor Ratings</title>
+</head>
+<body>
+  <h1>Doctor Ratings</h1>
+  <div id="doctors"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
